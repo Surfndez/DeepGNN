@@ -1,4 +1,4 @@
-aiohttp==3.10.2
+aiohttp==3.13.4
 attr==0.3.1
 fsspec==2021.8.1
 # Preferably the vershion should match C++ version defined in the WORKSPACE file.
@@ -13,6 +13,6 @@ pluggy==0.13.1
 py==1.10.0
 
 # For tests
-pytest==6.1.2
-requests==2.32.0
+pytest==9.0.3
+requests==2.33.0
 scipy==1.10.0
